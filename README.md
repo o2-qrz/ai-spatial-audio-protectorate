@@ -1,5 +1,10 @@
 
 
+<img src="www48.jpg" width="100%"><br><br>
+
+
+
+
 
 🔊 AI Spatial Audio Protectorate: Pure Sound for Home, Mobile & Cinema
 
