@@ -6,7 +6,16 @@
 
 ## 1. Two Calibration Modes: Quiet Home vs. Full Studio Power  Speakers sit cleanly beside an open window—keeping natural daylight and fresh air unobstructed while a child plays and a cat rests calmly in the room. Instead of one flat loudness curve, the system splits uncompressed `24-bit/96 kHz WAV` audio into two distinct hardware-verified modes: * **Button «5» (`Cat Verified` — Gentle Mode, `30–65 dB SPL`):** Mathematical True-Peak/LUFS limiters smooth out sudden loud spikes so they never startle a child's nervous system, while subtle acoustic details (birdsong, strings, breath) remain crisp. Domestic cats ignore compressed MP3 noise, yet relax and perk their ears at pure uncompressed transients. * **Button «20» (`Drive Mode`, up to `90 dB SPL`):** Full studio dynamic range (`0.0 dBFS` ceiling, `-6.0 dBFS` transient drum peaks, `-144 dBFS` Digital Black silence floor) delivering concert-grade punch and clarity without distortion. 
 
+****
 
+
+1. Dual Acoustic Calibration: Gentle Living vs. Studio Headroom
+
+Placed beside an open window, the speakers preserve fresh air and natural light while a child plays and a cat rests calmly nearby. Rather than forcing a single flat volume profile, the architecture routes uncompressed 24-bit / 96 kHz WAV audio into two hardware-enforced modes:
+
+Button «5» — Gentle Living Mode (30–65 dB SPL): Precision True-Peak and LUFS limiters soften abrupt acoustic spikes so they never startle a child's nervous system, while preserving delicate natural textures like birdsong, strings, and breath. Unlike compressed MP3 streams that pets ignore, unclipped acoustic transients keep a domestic cat relaxed and attentive.
+
+Button «20» — Full Studio Mode (up to 90 dB SPL): Unlocks complete studio headroom with a 0.0 dBFS ceiling, -6.0 dBFS transient drum peaks, and a -144 dBFS silence floor for concert-level clarity without distortion.
 
 
 
