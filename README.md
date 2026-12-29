@@ -4,7 +4,6 @@
 
 
 
-## 1. Two Calibration Modes: Quiet Home vs. Full Studio Power  Speakers sit cleanly beside an open window—keeping natural daylight and fresh air unobstructed while a child plays and a cat rests calmly in the room. Instead of one flat loudness curve, the system splits uncompressed `24-bit/96 kHz WAV` audio into two distinct hardware-verified modes: * **Button «5» (`Cat Verified` — Gentle Mode, `30–65 dB SPL`):** Mathematical True-Peak/LUFS limiters smooth out sudden loud spikes so they never startle a child's nervous system, while subtle acoustic details (birdsong, strings, breath) remain crisp. Domestic cats ignore compressed MP3 noise, yet relax and perk their ears at pure uncompressed transients. * **Button «20» (`Drive Mode`, up to `90 dB SPL`):** Full studio dynamic range (`0.0 dBFS` ceiling, `-6.0 dBFS` transient drum peaks, `-144 dBFS` Digital Black silence floor) delivering concert-grade punch and clarity without distortion. 
 
 ****
 
@@ -30,7 +29,15 @@ Button «20» — Full Studio Mode (up to 90 dB SPL): Unlocks complete studio h
 Published under **CC0-1.0 Public Domain** (zero licensing fees or patent friction), audio manufacturers (Klipsch, KEF, Focal, JBL, Bowers & Wilkins) can ship ready-made **`Home 4.2 Bi-Amp`** packages built for real apartments: * **4 Lightweight Bi-Amp Satellites (`300–6000 Hz`):** Placed cleanly in the four corners of the room—leaving panoramic windows unobstructed and removing bulky TV consoles. Active crossover isolates heavy bass currents from the satellites, delivering vocal and instrumental clarity with zero intermodulation distortion up to `90 dB`. * **2 Invisible Sealed Sub-Bass Pumps (`20–150 Hz`):** Tucked discreetly along a side wall or behind furniture. Operating at **50% excursion (\(X_{max}\))** in closed enclosures, dual bass modules deliver warm, soft tactile air cushion without wall boom or neighbor rumble. * **Mobile `-12 dB` & Street DSP:** On smartphones and cars, local device DSP senses ambient traffic rumble (`40–250 Hz`) and applies a signal-gated **`+6 to +10 dB` low-end boost** plus a **`2–4 kHz` speech clarity contour**—keeping the studio master 100% untouched. 
 
 
+2. Home 4.2 Bi-Amp Hardware Specification (CC0-1.0)
 
+Released into the public domain under CC0-1.0 with zero licensing fees, speaker builders can ship compact Home 4.2 Bi-Amp setups engineered for real living spaces:
+
+Four Corner Satellites (300–6000 Hz): Compact enclosures mounted in room corners keep windows clear and eliminate bulky media cabinets. Active crossovers block heavy bass currents from the drivers, preserving clean vocals and instruments up to 90 dB without intermodulation distortion.
+
+Dual Sealed Sub-Bass Modules (20–150 Hz): Hidden neatly along walls or behind furniture. Running at 50% excursion (X_max) inside closed cabinets, two low-end units create a soft, tactile air cushion without rattling walls or disturbing neighbors.
+
+Mobile -12 dB & Street DSP: On phones and in cars, local processing measures surrounding road rumble (40–250 Hz) and triggers a signal-gated +6 to +10 dB bass lift alongside a 2–4 kHz vocal clarity curve, leaving the studio master untouched.
 
 
 <img src="www50.jpg" width="100%"><br><br>
