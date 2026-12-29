@@ -64,30 +64,4 @@ Our 24-bit / 96 kHz Lossless WAV (90 dB) standard restores direct thermodynamic 
 
 Economic MetricOffice Cleaner (1 Shift Benchmark)Modern Streaming PlatformsLegacy Compressed Stores (iTunes / Aggregators)90 dB Open Alliance (60/40 Split)
 
-Output / Format
-
-Clean physical floorCompressed MP3 / AAC / OggCompressed AAC / MP3 (16-bit)Uncompressed 24-bit / 96 kHz WAV (90 dB)
-
-Upfront Entry Cost
-
-$0 (mop & bucket provided)$5,000–$50,000+ studio & promo$1,000–$10,000+ production & fees$10 flat compute tax (or $0 upfront via Deferred Compute Advance)
-
-Payout Unit
-
-$50.00 per physical shift~$0.003 per stream (after label cuts)~$0.60–$0.70 (minus distributor & PRO fees)60% ($0.30–$0.60 per track) + 50/50 direct P2P
-
-Break-Even / 1 Shift ($50)
-
-1 shift = $50.00~16,000+ streams~85 downloads17 sales ($10.20) recoup $10 tax; 84 sales ($50.40) = 1 Cleaner Shift
-
-15,000 Listeners Yield
-
-—$0.01 to $45 (starvation loop)Single-store downloads only$9,000 net to Card Owner (180 cleaner shifts) + cinema, retail & radio
-
-6. Why This Saves the Living Composer: The Cleaner vs. The Artist (M13 Math)
-
-*******
-
-
-
-
+****
