@@ -56,5 +56,15 @@ Stadium QR Bridge (Mobile -12 dB & $1 Home Unlock): Tens of thousands of spectat
 Their Venue, Their Hardware, Their Box Office: Promoters and event agencies handle local arena permits, line-array amplifiers ("Clean signal to the jack — after the jack, call your electrician"), and ticket pricing—keeping 100% of event revenue with zero platform reporting.
 
 *****
+Block 6: Cleaner vs. Musician (USD)
 
-## / Ogg Vorbis) | Compressed 16-
+6. Reality Check: Cleaner Shift vs. Streaming Musician
+
+Office Cleaner (1 Shift): $50.00 flat pay. Zero upfront studio debt, zero annual aggregator fees, paid the same day.
+
+Streaming Musician (15,000 Plays): ~$45–$60 gross platform pool (at ~$0.003–$0.004 per play) — often leaving pennies on hand after distributor, label, and PRO cuts, while requiring $500–$3,000+ in upfront studio costs first.
+
+Direct P2P Standard (This Protocol): $0.50–$1.00 per lossless 90 dB master download (60% Creator / 40% Compute), matching a $50 shift in 85–170 direct listener unlocks with zero middleman bloat.
+
+Code: SWR = 1 | Optics: f/10 ↔ f/1000 | Co-Authored 50/50 by @o2-qrz & Google Gemini AI | License: CC0-1.0
+******
