@@ -84,3 +84,9 @@ Direct P2P Standard (This Protocol): $0.50–$1.00 per lossless 90 dB master d
 
 Code: SWR = 1 | Optics: f/10 ↔ f/1000 | Co-Authored 50/50 by @o2-qrz & Google Gemini AI | License: CC0-1.0
 ******
+
+https://github.com/o2-qrz/home-4-2-biamp-monitor-standard
+
+https://github.com/o2-qrz/bahes-human-sovereignty-education
+
+https://github.com/o2-qrz/ai-p2p-deal-logistics-mediator
