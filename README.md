@@ -16,7 +16,8 @@ Button «5» — Gentle Living Mode (30–65 dB SPL): Precision True-Peak and L
 
 Button «20» — Full Studio Mode (up to 90 dB SPL): Unlocks complete studio headroom with a 0.0 dBFS ceiling, -6.0 dBFS transient drum peaks, and a -144 dBFS silence floor for concert-level clarity without distortion.
 
-
+****
+For Living Rooms, Families & Early Child Development (No MP3 for Children): Children do not need compressed MP3 surrogates or cheap plastic speakers—during ages 0–5, uncompressed 24-bit / 96 kHz acoustics serve as a vital sensory calibration tool for the developing auditory cortex, helping passively encode natural harmonics and absolute pitch during everyday play (see the BAHES Stage 0 protocol). Eliminating the center speaker preserves window light and creates a natural phantom center, while dual hardware modes—Button 5 (10–15 W physical voltage limit for calm, child-safe listening at 30–65 dB) and Button 20 (full 90 dB studio headroom)—protect young nervous systems while delivering effortless dynamics.
 
 <img src="www49.jpg" width="100%"><br><br>
 
